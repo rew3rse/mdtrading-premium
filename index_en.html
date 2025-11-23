@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Premium Lifetime — Payment</title>
+  <style>
+    :root{
+      --accent:#c0392b;
+      --bg:#f7ecd8;
+      --text:#0e0e0e;
+      --muted:#6a6a6a;
+      --card-bg: rgba(255,255,255,0.95);
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 8px 30px rgba(0,0,0,0.08);
+      font-family: Inter, 'Helvetica Neue', Arial, sans-serif;
+    }
+    html,body{height:100%;margin:0;}
+    body{
+      background: var(--bg) center/cover no-repeat fixed;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+      color:var(--text);
+    }
+    .wrap{
+      max-width:980px;
+      width:100%;
+      background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(255,255,255,0.95));
+      border-radius:16px;
+      padding:28px;
+      box-shadow:var(--shadow);
+      border: 1px solid rgba(0,0,0,0.04);
+      backdrop-filter: blur(4px);
+    }
+    header{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      flex-wrap:wrap;
+    }
+    .logo{
+      width:84px;height:84px;border-radius:12px;
+      background:linear-gradient(180deg,#f2e6cf,#e9dcc6);
+      display:flex;align-items:center;justify-content:center;
+      font-weight:800;font-size:20px;color:#222;border:1px solid rgba(0,0,0,0.04);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    }
+    h1{font-size:34px;margin:0;letter-spacing:0.4px;}
+    p.lead{margin:6px 0 16px;color:var(--muted);font-size:15px}
+    .card{
+      background:var(--card-bg);padding:18px;border-radius:12px;box-shadow:var(--shadow);
+    }
+    .price{font-size:26px;font-weight:800}
+    .btn{
+      display:inline-flex;align-items:center;gap:10px;
+      padding:10px 14px;border-radius:10px;border:0;font-weight:700;
+      cursor:pointer;text-decoration:none;color:white;
+      box-shadow:0 6px 14px rgba(0,0,0,0.10);
+      transition:transform .14s ease, box-shadow .14s ease;
+    }
+    .btn:hover{transform:translateY(-3px);box-shadow:0 18px 30px rgba(0,0,0,0.12)}
+    .btn-paypal{background:#003087;}
+    .btn-stripe{background:#635bff;}
+    .btn-crypto{background:#0b6b35;}
+    .note{font-size:13px;color:var(--muted);margin-top:10px}
+    footer{font-size:13px;color:var(--muted);margin-top:16px;text-align:center}
+    /* Responsive */
+    @media (max-width:540px){
+      .logo{width:72px;height:72px}
+      h1{font-size:22px}
+      .price{font-size:20px}
+      .wrap{padding:18px}
+    }
+    /* small helper */
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .pill{background:rgba(0,0,0,0.04);padding:6px 10px;border-radius:999px;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">PREM</div>
+      <div style="flex:1;min-width:180px">
+        <h1>Premium Lifetime — lifetime access</h1>
+        <p class="lead">One-time payment. No monthly fees. Activated immediately.</p>
+        <div class="row" style="margin-top:6px">
+          <div class="pill">Secure payment guarantee</div>
+          <div class="pill">14-day refund policy</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="card" style="margin-top:20px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <div class="price">€150 — one-time</div>
+          <div style="color:var(--muted);margin-top:6px;font-size:14px">Included: all updates, VIP Discord badge and priority support.</div>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:12px">
+        <!-- IMPORTANT: these links are the original payment links from your uploaded file -->
+        <a class="btn btn-paypal" href="http://paypal.me/rew3rse/150" target="_blank" rel="noopener">Pay with PayPal</a>
+        <a class="btn btn-stripe" href="https://buy.stripe.com/7sY00i3c60i161C1P8gbm00" target="_blank" rel="noopener">Pay with Card (Stripe)</a>
+        <a class="btn btn-crypto" href="https://commerce.coinbase.com/checkout/5fcb146e-a484-40ff-bf48-a300fa262dee" target="_blank" rel="noopener">Pay with Crypto</a>
+      </div>
+
+      <div class="note">
+        After payment you will receive instructions (by email) on how prisijungti prie Premium ir gauti Discord role. If you have any questions — reply to the same email.
+      </div>
+    </div>
+
+    <footer>
+      All payments are processed securely. © Premium Access — Made for you. <br/>
+      <a href="file:///mnt/data/premium_lifetime_payment.html" target="_blank">Open original file</a>
+    </footer>
+  </div>
+</body>
+</html>
